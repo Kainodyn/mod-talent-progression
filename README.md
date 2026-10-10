@@ -32,7 +32,7 @@ Aldrynth custom AzerothCore module: talent points from level 1, plus configurabl
 | `ragnaros` … `cthun` | Vanilla ends | standard | matching kill achievement |
 | `kt_classic` | Kel'Thuzad (Classic Naxx40) | `351019` | ach 533 |
 | `kt_wotlk` | Kel'Thuzad (WotLK) | `15990` | ach 574/575 |
-| `gruul` … `kiljaeden` | TBC ends | standard | matching kill achievement |
+| `gruul` … `kiljaeden` | TBC ends, including Prince Malchezaar (`15690`, ach 690) | standard | matching kill achievement |
 | `malygos` … `algalon` | WotLK ends | standard | matching kill achievement |
 
 ## Install

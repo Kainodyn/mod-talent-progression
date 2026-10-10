@@ -60,6 +60,7 @@ namespace
     uint32 const Ent_Magtheridon[]     = { 17257 };
     uint32 const Ent_Vashj[]           = { 21212 };
     uint32 const Ent_Kaelthas[]        = { 19622 };
+    uint32 const Ent_Malchezaar[]      = { 15690 };
     uint32 const Ent_Archimonde[]      = { 17968 };
     uint32 const Ent_Illidan[]         = { 22917 };
     uint32 const Ent_Zuljin[]          = { 23863 };
@@ -85,6 +86,7 @@ namespace
     uint32 const Ach_Magtheridon[]     = { 693 };
     uint32 const Ach_Vashj[]           = { 694 };
     uint32 const Ach_Kaelthas[]        = { 696 };
+    uint32 const Ach_Malchezaar[]      = { 690 };
     uint32 const Ach_Archimonde[]      = { 695 };
     uint32 const Ach_Illidan[]         = { 697 };
     uint32 const Ach_Zuljin[]          = { 691 };
@@ -123,6 +125,7 @@ namespace
         { "magtheridon",     "Magtheridon",              TP_ARR(Ent_Magtheridon),    TP_ARR(Ach_Magtheridon) },
         { "vashj",           "Lady Vashj",               TP_ARR(Ent_Vashj),          TP_ARR(Ach_Vashj) },
         { "kaelthas",        "Kael'thas Sunstrider",     TP_ARR(Ent_Kaelthas),       TP_ARR(Ach_Kaelthas) },
+        { "malchezaar",      "Prince Malchezaar",       TP_ARR(Ent_Malchezaar),     TP_ARR(Ach_Malchezaar) },
         { "archimonde",      "Archimonde",               TP_ARR(Ent_Archimonde),     TP_ARR(Ach_Archimonde) },
         { "illidan",         "Illidan Stormrage",        TP_ARR(Ent_Illidan),        TP_ARR(Ach_Illidan) },
         { "zuljin",          "Zul'jin",                  TP_ARR(Ent_Zuljin),         TP_ARR(Ach_Zuljin) },

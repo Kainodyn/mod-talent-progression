@@ -70,4 +70,4 @@ TalentProgression.RetroEnable = 1
 #        Default:     (all catalog credits — see README)
 #
 
-TalentProgression.EnabledCredits = "azuregos,kazzak,ysondre,lethon,emeriss,taerar,doomwalker,doomlord_kazzak,onyxia,ragnaros,nefarian,hakkar,ossirian,cthun,kt_classic,kt_wotlk,gruul,magtheridon,vashj,kaelthas,archimonde,illidan,zuljin,kiljaeden,malygos,sartharion,yogg_saron,anubarak,lich_king,halion,algalon"
+TalentProgression.EnabledCredits = "azuregos,kazzak,ysondre,lethon,emeriss,taerar,doomwalker,doomlord_kazzak,onyxia,ragnaros,nefarian,hakkar,ossirian,cthun,kt_classic,kt_wotlk,gruul,magtheridon,vashj,kaelthas,malchezaar,archimonde,illidan,zuljin,kiljaeden,malygos,sartharion,yogg_saron,anubarak,lich_king,halion,algalon"
