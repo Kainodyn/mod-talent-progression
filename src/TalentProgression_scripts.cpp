@@ -16,6 +16,7 @@
 #include "Group.h"
 #include "Log.h"
 #include "Player.h"
+#include "PlayerbotMgr.h"
 #include "ScriptMgr.h"
 #include "Tokenize.h"
 #include "UnitScript.h"
@@ -370,7 +371,8 @@ namespace
 
     bool IsRealPlayer(Player* player)
     {
-        return player && player->GetSession() && !player->GetSession()->IsBot();
+        return player && player->GetSession() && !player->GetSession()->IsHeadless() &&
+            !sPlayerbotsMgr.GetPlayerbotAI(player);
     }
 
     void AwardGroupMembers(Group* group, Creature* killed, Unit* killer, std::function<void(Player*)> const& consider)
@@ -512,11 +514,17 @@ public:
 
     void OnPlayerLogin(Player* player) override
     {
+        if (!IsRealPlayer(player))
+            return;
+
         ReconcilePlayerCredits(player);
     }
 
     void OnPlayerCalculateTalentsPoints(Player const* player, uint32& talentPointsForLevel) override
     {
+        if (!IsRealPlayer(const_cast<Player*>(player)))
+            return;
+
         if (!sConfigMgr->GetOption<bool>("TalentProgression.Enable", true))
             return;
 
